@@ -14,9 +14,9 @@ app.use("/", (req, res) => {
     res.send("Contact Form API is running");
 })
 
-sequilize.authenticate()
-    .then(() => console.log('Database connected...')
-    .catch(err => console.log("Database connection error: ", err)));
+sequelize.authenticate()
+    .then(() => console.log('Database connected...'))
+    .catch(err => console.error("Database connection error: ", err));
 
 const PORT = process.env.PORT || 4000;
 app.listen(PORT, () => {
